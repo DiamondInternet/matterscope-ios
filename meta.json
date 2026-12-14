@@ -1,0 +1,39 @@
+{
+ "trackId": 6806818363,
+ "trackName": "MatterScope: Atoms & Molecules",
+ "version": "1.2",
+ "minimumOsVersion": "17.0",
+ "genres": [
+  "Education",
+  "Reference"
+ ],
+ "releaseDate": "2026-09-16T07:00:00Z",
+ "trackViewUrl": "https://apps.apple.com/gb/app/matterscope-atoms-molecules/id6806818363?uo=4",
+ "artworkUrl512": "https://is1-ssl.mzstatic.com/image/thumb/Purple221/v4/bc/e2/ae/bce2ae91-e021-0f32-5fba-b14deb5b1223/AppIcon-0-0-1x_U007epad-0-1-85-220.png/512x512bb.jpg",
+ "screenshotUrls": [
+  "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/23/4b/7c/234b7c1c-7cf3-3150-9323-8ca6c3b5483e/01-home.png/320x480bb.jpg",
+  "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/41/af/bd/41afbd22-65f3-12d2-535d-d205cb44ce2e/05-element-oxygen.png/320x480bb.jpg",
+  "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/4f/ef/88/4fef8854-24fe-b58d-efb2-5fd7c779738e/06-atom.png/320x480bb.jpg",
+  "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/7d/21/65/7d216529-40a1-619d-dca3-509366e1edba/07-nucleus.png/320x480bb.jpg",
+  "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/56/9d/e6/569de6fd-e90a-1e9a-6258-1d59224f9650/04-molecule.png/320x480bb.jpg",
+  "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/14/3b/4a/143b4a61-5228-9be3-f417-c28a805e7efe/02-materials-hub.png/320x480bb.jpg",
+  "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/da/02/40/da0240aa-3c27-28b0-e930-bd6a0c8f95e5/03-wood.png/320x480bb.jpg",
+  "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/38/db/24/38db2467-4eba-d9b1-6720-e304a1b9391a/10-scale.png/320x480bb.jpg",
+  "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/be/73/7b/be737bc5-4560-7448-57e4-447b9731a865/08-periodic-table.png/320x480bb.jpg",
+  "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/2a/75/36/2a75366a-d4ce-646c-12a5-f4ed8dd88a57/09-evolution.png/320x480bb.jpg"
+ ],
+ "ipadScreenshotUrls": [
+  "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/ce/4c/7f/ce4c7fda-b543-eb19-bf69-db9a537b64ee/01-home.png/360x480bb.jpg",
+  "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/41/6c/13/416c135b-c06d-1009-ec65-29dadddb3b98/05-element-oxygen.png/360x480bb.jpg",
+  "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/8f/c3/ec/8fc3ec6e-0529-5f8a-dda7-70cae8eb1b41/06-atom.png/360x480bb.jpg",
+  "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/6a/43/fc/6a43fc7b-aa77-aa2a-368d-f774e4472c8d/07-nucleus.png/360x480bb.jpg",
+  "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/00/79/0b/00790b6d-8eed-6c01-f4b3-8faff12cf54c/09-evolution.png/360x480bb.jpg",
+  "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/c8/55/92/c8559207-dfc6-06e8-850c-3ce914dadd97/04-molecule.png/360x480bb.jpg",
+  "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/e8/b6/6e/e8b66e4d-989a-9353-8d0e-a6ce496395d8/02-materials-hub.png/360x480bb.jpg",
+  "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/29/f1/4a/29f14a27-47c8-ef45-c716-dfec2bd7884f/03-wood.png/360x480bb.jpg",
+  "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource221/v4/35/11/6d/35116dda-40b6-f7fc-461d-d511101de3ff/10-scale.png/360x480bb.jpg",
+  "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/a9/4b/41/a94b416e-38ee-a223-f32a-efd7033b9394/08-periodic-table.png/360x480bb.jpg"
+ ],
+ "formattedPrice": "Free",
+ "userRatingCount": 0
+}
